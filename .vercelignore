@@ -1,0 +1,5 @@
+# Never upload private or local-only files
+.env*
+.vercel
+.gitignore
+.vercelignore

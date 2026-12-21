@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lakshmi Varasri | AI &amp; ML Developer</title>
+  <meta name="description" content="Portfolio of Sirigibathina Lakshmi Varasri, B.Tech AI & ML student at Sandip University, building deep learning, robotics, and full-stack projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#2563eb" />
+
+  <!-- Link preview on LinkedIn, WhatsApp, etc. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lakshmi-varasri.vercel.app/" />
+  <link rel="canonical" href="https://lakshmi-varasri.vercel.app/" />
+  <meta property="og:title" content="Sirigibathina Lakshmi Varasri | AI &amp; ML Developer" />
+  <meta property="og:description" content="B.Tech AI &amp; ML student at Sandip University, former IIT Tirupati research intern, and Google Gemini Student Ambassador." />
+  <meta property="og:image" content="https://lakshmi-varasri.vercel.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>
+    // Apply saved theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ========== NAV ========== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo">LV<span>.</span></a>
+
+      <nav>
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="icon-btn nav__burger" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <!-- Animated neural-network background (drawn by script.js) -->
+      <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+      <div class="container hero__inner">
+        <p class="hero__eyebrow hero-anim" style="--d: 0.1s"><span class="pulse-dot"></span>B.Tech AI &amp; ML · Sandip University</p>
+        <h1 class="hero__title">
+          <span class="word"><span style="--d: 0.25s">Sirigibathina</span></span><br />
+          <span class="word"><span style="--d: 0.4s">Lakshmi</span></span>
+          <span class="word"><span style="--d: 0.5s">Varasri</span></span>
+        </h1>
+        <p class="hero__text hero-anim" style="--d: 0.9s">
+          I'm a B.Tech Artificial Intelligence &amp; Machine Learning student at Sandip University,
+          a former research intern at IIT Tirupati, and a Google Gemini Student Ambassador.
+          I work on deep learning, robot navigation, and full-stack web apps.
+        </p>
+        <div class="hero__cta hero-anim" style="--d: 1.05s">
+          <a href="#projects" class="btn btn--primary">View my work</a>
+          <a href="LakshmiVarasri_Resume.pdf" class="btn btn--ghost" download="LakshmiVarasri_Resume.pdf">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+            Download Resume
+          </a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+        <ul class="socials hero-anim" style="--d: 1.2s">
+          <li><a href="https://github.com/varasrisiri" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+          </a></li>
+          <li><a href="https://linkedin.com/in/sirigibathinalakshmi-varasri" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33 0-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a></li>
+          <li><a href="mailto:lakshmivarasri@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          </a></li>
+        </ul>
+      </div>
+      <a href="#about" class="scroll-cue hero-anim" style="--d: 1.5s" aria-label="Scroll to About section"><span></span></a>
+    </section>
+
+    <!-- ========== TECH MARQUEE ========== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Python</span><span>PyTorch</span><span>Computer Vision</span><span>Deep Learning</span>
+        <span>ROS 2</span><span>TensorRT</span><span>React</span><span>TypeScript</span>
+        <span>Node.js</span><span>PostgreSQL</span><span>Flask</span><span>Supabase</span><span>Gemini API</span>
+        <!-- duplicated for a seamless loop -->
+        <span>Python</span><span>PyTorch</span><span>Computer Vision</span><span>Deep Learning</span>
+        <span>ROS 2</span><span>TensorRT</span><span>React</span><span>TypeScript</span>
+        <span>Node.js</span><span>PostgreSQL</span><span>Flask</span><span>Supabase</span><span>Gemini API</span>
+      </div>
+    </div>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">About Me</h2>
+        <div class="about reveal">
+          <div class="about__text">
+            <p>
+              Hello! I'm Lakshmi Varasri, a second-year B.Tech AI &amp; ML student at
+              Sandip University in Nashik, originally from Andhra Pradesh.
+            </p>
+            <p>
+              I enjoy problems that sit between research and engineering. At IIT Tirupati I studied
+              CNNs for real-time defect detection in metal 3D printing. Outside class I build complete
+              products: a blood donation platform, a navigation system for GPS-denied ground robots,
+              and an AI-powered platform for learning Python.
+            </p>
+            <p>
+              I'm the branch topper in AI &amp; ML and among the top 5 students in my college by CGPA.
+              Right now I'm learning React, Node.js, Express, OpenCV, and Docker.
+            </p>
+            <ul class="stats">
+              <li><strong><span data-count="9.10" data-decimals="2">9.10</span></strong><span>CGPA / 10</span></li>
+              <li><strong>Top <span data-count="5">5</span></strong><span>College-wide rank</span></li>
+              <li><strong><span data-count="3">3</span></strong><span>Projects</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal">Skills</h2>
+        <div class="skills">
+          <div class="skill-card reveal">
+            <h3>Languages</h3>
+            <ul class="tags"><li>Python</li><li>C</li><li>SQL</li><li>TypeScript</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Machine Learning &amp; AI</h3>
+            <ul class="tags">
+              <li>Machine Learning</li><li>Deep Learning</li><li>Computer Vision</li>
+              <li>CNNs</li><li>Transfer Learning</li><li>PyTorch</li><li>Gemini API</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Robotics</h3>
+            <ul class="tags"><li>ROS 2</li><li>Nav2</li><li>Gazebo</li><li>TensorRT</li><li>Sensor Fusion</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Web &amp; Backend</h3>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>Tailwind CSS</li><li>Flask</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Databases</h3>
+            <ul class="tags"><li>PostgreSQL</li><li>SQLite</li><li>Supabase</li></ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Tools</h3>
+            <ul class="tags">
+              <li>Git</li><li>GitHub</li><li>VS Code</li><li>Jupyter</li>
+              <li>Render</li><li>Vercel</li><li>LaTeX</li>
+            </ul>
+          </div>
+          <div class="skill-card skill-card--wide reveal">
+            <h3>Currently Learning</h3>
+            <ul class="tags tags--muted"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>OpenCV</li><li>Docker</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE & EDUCATION ========== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section__title reveal">Experience &amp; Education</h2>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__date">Jan 2026 – Mar 2026</span>
+            <h3>Research Intern, Mechanical Dept. · <span class="accent">IIT Tirupati</span></h3>
+            <ul class="bullets">
+              <li>Researched deep learning for real-time defect detection in metal additive manufacturing.</li>
+              <li>Studied 3 CNN architectures (ResNet, VGG, EfficientNet) for computer vision defect recognition.</li>
+              <li>Analyzed multi-sensor data to detect 2 anomaly types (porosity and surface cracks) and improve prediction pipelines.</li>
+              <li>Worked with Dr. Mamilla Ravi Sankar, Head of the Department, on defect-detection research.</li>
+            </ul>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">2024 – 2028 (Ongoing)</span>
+            <h3>B.Tech, Artificial Intelligence &amp; Machine Learning · <span class="accent">Sandip University, Nashik</span></h3>
+            <p>CGPA 9.10 / 10 over 4 semesters. Coursework: Data Structures &amp; Algorithms, Operating Systems, DBMS, Computer Vision.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">2024</span>
+            <h3>Intermediate (XII), MPC · <span class="accent">Andhra Pradesh Board</span></h3>
+            <p>Scored 97.1%.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">2022</span>
+            <h3>SSC (X) · <span class="accent">Andhra Pradesh Board of Secondary Education</span></h3>
+            <p>Scored 95.1%.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal">Projects</h2>
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project__top">
+              <span class="project__year">2026</span>
+              <div class="project__links">
+                <a href="https://github.com/varasrisiri/BloodMitra" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://blood-mitra.vercel.app" target="_blank" rel="noopener">Live</a>
+              </div>
+            </div>
+            <h3 class="project__title">BloodMitra</h3>
+            <p class="project__desc">A full-stack blood donation platform that connects donors, recipients, and hospitals in real time.</p>
+            <ul class="bullets bullets--small">
+              <li>Matching engine alerts compatible donors by ABO blood group.</li>
+              <li>Hospital portal with live inventory across 8 blood groups.</li>
+              <li>3 security layers (sessions, RBAC, advisory locks) and 34 automated security tests.</li>
+            </ul>
+            <ul class="project__tech"><li>React</li><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li></ul>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__top">
+              <span class="project__year">SIH 2026</span>
+              <div class="project__links">
+                <a href="https://drishti-sih-prototype.vercel.app" target="_blank" rel="noopener">Prototype</a>
+              </div>
+            </div>
+            <h3 class="project__title">DRISHTI: UGV Navigation</h3>
+            <p class="project__desc">Navigation for ground robots working without GPS, built for Smart India Hackathon 2026. Prototype and Gazebo simulation built; work ongoing.</p>
+            <ul class="bullets bullets--small">
+              <li>SPARSH: 2-layer navigation engine with a CUDA-RANSAC safety shield.</li>
+              <li>4-sensor fusion (RGB-D, thermal, LiDAR, IMU) with visual-inertial odometry.</li>
+              <li>Nav2 planning with a &lt;8 ms TensorRT target on Jetson Orin Nano.</li>
+            </ul>
+            <ul class="project__tech"><li>ROS 2</li><li>Nav2</li><li>PyTorch</li><li>TensorRT</li><li>Gazebo</li></ul>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__top">
+              <span class="project__year">June 2026</span>
+              <div class="project__links">
+                <a href="https://github.com/varasrisiri/Pylab-AI" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://pylab-ai.onrender.com" target="_blank" rel="noopener">Live</a>
+              </div>
+            </div>
+            <h3 class="project__title">PyLab AI</h3>
+            <p class="project__desc">An AI-powered platform for learning Python, with 19 modules, 60+ project templates, and XP and badges.</p>
+            <ul class="bullets bullets--small">
+              <li>Step-by-step code visualizer built on <code>sys.settrace</code>.</li>
+              <li>SQLite + Supabase with Row Level Security on every table.</li>
+              <li>Gemini-powered hints and explanations, with an offline fallback.</li>
+            </ul>
+            <ul class="project__tech"><li>Python</li><li>Flask</li><li>Supabase</li><li>SQLite</li><li>Gemini API</li></ul>
+          </article>
+        </div>
+        <p class="projects__more reveal">
+          More on <a href="https://github.com/varasrisiri" target="_blank" rel="noopener" class="accent">GitHub →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== ACHIEVEMENTS & CERTIFICATIONS ========== -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <h2 class="section__title reveal">Achievements &amp; Certifications</h2>
+        <div class="achievements">
+          <div class="skill-card reveal">
+            <h3>Achievements &amp; Leadership</h3>
+            <ul class="bullets">
+              <li><strong>Google Gemini Student Ambassador</strong>, 2026 cohort.</li>
+              <li><strong>Smart India Hackathon 2026</strong>, internal round with Team Newbies.</li>
+              <li><strong>Top 5 students college-wide</strong> by CGPA and <strong>Branch Topper</strong>, AI &amp; ML (2024 – present).</li>
+              <li>Event Manager, LEADS Club, Sandip University (2025 – 2026).</li>
+              <li>PR &amp; Marketing Head, SUN AIML Club, Sandip University (2025 – 2026).</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Certifications</h3>
+            <ul class="certs">
+              <li><span>IIT Tirupati Research Internship Certificate</span><small>Jan – Mar 2026</small></li>
+              <li><span>Business and Sustainable Development, NPTEL Elite (IIT Bombay)</span><small>Aug – Sep 2026</small></li>
+              <li><span>Corporate Social Responsibility, NPTEL (IIT Kharagpur)</span><small>Jul – Sep 2025</small></li>
+              <li><span>C Programming For Beginners, Udemy</span><small>2026</small></li>
+              <li><span>Python DSA by Scott Barrett, Udemy</span><small>Ongoing</small></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner reveal">
+        <h2 class="section__title section__title--center">Get In Touch</h2>
+        <p class="contact__text">
+          I'm open to internships, research collaborations, and hackathon teams.
+          If you have a question or an idea, send me a message.
+        </p>
+        <ul class="contact__links">
+          <li><a href="mailto:lakshmivarasri@gmail.com">lakshmivarasri@gmail.com</a></li>
+          <li><a href="LakshmiVarasri_Resume.pdf" download="LakshmiVarasri_Resume.pdf">Resume (PDF)</a></li>
+          <li><a href="https://linkedin.com/in/sirigibathinalakshmi-varasri" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/varasrisiri" target="_blank" rel="noopener">GitHub</a></li>
+          <li><span>Nashik, Maharashtra, India</span></li>
+        </ul>
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required maxlength="100" autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required maxlength="200" autocomplete="email" />
+          </div>
+          <div class="field field--full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required maxlength="2000"></textarea>
+          </div>
+          <!-- Hidden spam trap: real visitors never see or tick this -->
+          <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          <button type="submit" class="btn btn--primary field--full">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; built by Lakshmi Varasri · © <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
